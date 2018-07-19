@@ -1,1 +1,1 @@
-![Saffron Code](https://github.com/SaffronCode/SaffronCode/blob/Doc/Doc/Logo/32.png?raw=true) SaffronCode Co.
+![Saffron Code](https://github.com/SaffronCode/SaffronCode/blob/Doc/Doc/Logo/16.png?raw=true) SaffronCode Co.
