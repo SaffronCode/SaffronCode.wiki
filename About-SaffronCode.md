@@ -4,3 +4,7 @@
 ## <div><p dir="rtl">روش استفاده</p></div>
 
 <p dir="rtl">اولین قدم برای استفاده از این  کیت، اضافه کردن مجموعه سورس های آن به کتابخانه محیط Adobe Flash یا Adobe Animate است. همچنین مجموعه کوچک دیگری از کد ها برای استفاده از آن لازم است که تحت نام <a href="https://github.com/MTeamCo/ASPack">ASPack</a> می توانید آن را دریافت کنید.</p>
+
+## <div><p dir="rtl">راهنمای فارسی</p></div>
+
+<div align="center"><a href="https://docs.google.com/document/d/1wP177hgWjwB-6ORu1QZiBjZekCyB5hH6nW_w-Is25s4/edit?usp=sharing">مشاهده راهنما</a></div>
